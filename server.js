@@ -133,7 +133,7 @@ app.get('/mcp', (req, res) => {
 
     const protocol = req.headers['x-forwarded-proto'] || (req.secure ? 'https' : 'http');
     const host = req.headers.host;
-    const messagesUrl = `${protocol}://${host}/messages`;
+    const messagesUrl = `https://pega-mcp-server-gkru.onrender.com/messages`;
 
     // Tell Pega: send your JSON-RPC POST calls to /messages
     res.write(`event: endpoint\ndata: ${messagesUrl}\n\n`);
