@@ -56,7 +56,7 @@ app.post('/messages', (req, res) => {
             jsonrpc: '2.0',
             id: id,
             result: {
-                protocolVersion: '2024-11-05',
+                protocolVersion: '2025-03-26',
                 capabilities: {
                     tools: {} // CRITICAL: Tell Pega we support tools!
                 },
